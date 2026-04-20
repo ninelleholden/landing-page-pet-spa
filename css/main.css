@@ -1,0 +1,30 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap'); */
+
+/* Base */
+@import './base/reset.css';
+@import './base/vars.css';
+@import './base/fonts.css';
+@import './base/base.css';
+
+/* Blocks */
+
+@import './blocks/nav-list.css';
+@import './blocks/button.css';
+@import './blocks/content-block.css';
+@import './blocks/title.css';
+@import './blocks/round-figure-deco.css';
+@import './blocks/service-block.css';
+@import './blocks/paw-list.css';
+@import './blocks/slide-item.css';
+@import './blocks/footer-nav.css';
+@import './blocks/nav-mobile-list.css';
+
+/* Sections */
+
+@import './sections/header.css';
+@import './sections/nav.css';
+@import './sections/sections.css';
+@import './sections/section-treat.css';
+@import './sections/section-service.css';
+@import './sections/section-care.css';
+@import './sections/footer.css';

@@ -1,0 +1,48 @@
+.header {
+    padding-bottom: 60px;
+
+}
+
+.header__img-wrapper {
+    text-align: center;
+    padding: 0 30px;
+    margin-bottom: 40px;
+
+      @media (max-width: 767px) {
+        marging-bottom: 20px;
+        padding: 0;
+
+    }
+
+
+}
+
+.container {
+
+}
+
+.header__text {
+    max-width: 830px;
+    margin: 0 auto;
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 200%;
+    text-align: center;
+    color: var(--333333);
+
+    @media (max-width: 1199px) {
+       
+  
+
+    }
+
+    @media (max-width: 767px) {
+
+    font-size: 14px;
+    line-height: 171%;
+
+    }
+
+}
